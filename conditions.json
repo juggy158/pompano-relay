@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-06T21:38:18+00:00",
-  "generated_et": "2026-12-06 5:38 PM ET",
+  "generated_utc": "2026-12-08T03:22:16+00:00",
+  "generated_et": "2026-12-07 11:22 PM ET",
   "beach": "Pompano Beach, FL (Broward County)",
   "flag": {
     "colors": [
@@ -8,129 +8,99 @@
     ],
     "flag_says": "GO",
     "double_red": false,
-    "sea_pests": "Man O War",
+    "sea_pests": null,
     "water_temp_f": 80,
-    "air_temp_f": 79,
+    "air_temp_f": 76,
     "unavailable": false,
     "stale": false,
     "demo_data": false,
-    "last_updated_utc": "2026-12-06T21:38:19.235Z"
+    "last_updated_utc": "2026-12-08T03:16:50.817Z"
   },
   "alerts": [],
   "swim_window_1_to_6pm": {
-    "hours": [
-      {
-        "hour_et": "5 PM",
-        "temp_f": 81,
-        "precip_pct": 1,
-        "forecast": "Sunny",
-        "wind": "9 mph"
-      },
-      {
-        "hour_et": "6 PM",
-        "temp_f": 81,
-        "precip_pct": 1,
-        "forecast": "Sunny",
-        "wind": "8 mph"
-      }
-    ],
-    "max_precip_pct": 1,
+    "hours": [],
+    "max_precip_pct": null,
     "thunder_in_window": false
   },
   "rip_current": {
-    "broward_risk": "Moderate",
-    "surf_height": "1 to 2 feet",
+    "broward_risk": "Low",
+    "surf_height": "1 foot or less",
     "thunderstorm_potential": "None",
     "waterspout_risk": "None",
     "max_heat_index": null,
-    "issued": "2026-12-06T20:11:00+00:00",
+    "issued": "2026-12-07T20:21:00+00:00",
     "note": "Rip risk is informational only, never a veto - the live flag governs. Thunderstorm and waterspout fields DO matter: those are hard no-goes."
   },
   "water_quality": {
     "any_broward_advisory": false,
     "advisories": [],
-    "nearest_sites_to_pompano": {
-      "COMMERCIAL BLVD PIER": {
-        "site": "COMMERCIAL BLVD PIER",
-        "sampled": "11/30/2026",
-        "enterococcus": "30",
-        "status": "Good",
-        "advisory": "No"
-      },
-      "DEERFIELD BEACH PIER": {
-        "site": "DEERFIELD BEACH PIER",
-        "sampled": "11/30/2026",
-        "enterococcus": "9",
-        "status": "Good",
-        "advisory": "No"
-      }
-    },
+    "nearest_sites_to_pompano": {},
     "all_sites": [
       {
-        "site": "BAHIA MAR",
+        "site": "Bahia Mar",
         "sampled": "11/30/2026",
         "enterococcus": "9",
         "status": "Good",
         "advisory": "No"
       },
       {
-        "site": "BIRCH STATE PARK",
+        "site": "Birch State Park",
         "sampled": "11/30/2026",
         "enterococcus": "9",
         "status": "Good",
         "advisory": "No"
       },
       {
-        "site": "COMMERCIAL BLVD PIER",
+        "site": "Commercial Blvd Pier",
         "sampled": "11/30/2026",
         "enterococcus": "30",
         "status": "Good",
         "advisory": "No"
       },
       {
-        "site": "CUSTER ST BEACH",
+        "site": "Custer St Beach",
         "sampled": "11/30/2026",
         "enterococcus": "9",
         "status": "Good",
         "advisory": "No"
       },
       {
-        "site": "DANIA BEACH",
+        "site": "Dania Beach",
         "sampled": "11/30/2026",
         "enterococcus": "9",
         "status": "Good",
         "advisory": "No"
       },
       {
-        "site": "DEERFIELD BEACH PIER",
+        "site": "Deerfield Beach Pier",
         "sampled": "11/30/2026",
         "enterococcus": "9",
         "status": "Good",
         "advisory": "No"
       },
       {
-        "site": "DEERFIELD BEACH SE 10TH ST",
+        "site": "Deerfield Beach SE 10th St",
         "sampled": "11/30/2026",
         "enterococcus": "10",
         "status": "Good",
         "advisory": "No"
       },
       {
-        "site": "HALLANDALE BEACH BLVD",
+        "site": "Hallandale Beach Blvd",
         "sampled": "11/30/2026",
         "enterococcus": "20",
         "status": "Good",
         "advisory": "No"
       },
       {
-        "site": "HARRISON STREET",
+        "site": "Harrison Street",
         "sampled": "11/30/2026",
         "enterococcus": "9",
         "status": "Good",
         "advisory": "No"
       },
       {
-        "site": "JOHN LLOYD PARK",
+        "site": "John Lloyd Park",
         "sampled": "11/30/2026",
         "enterococcus": "9",
         "status": "Good",
@@ -150,7 +120,7 @@
   "verdict": {
     "call": "GO",
     "stoppers": [],
-    "summary": "The flag is yellow as of 5:38 PM ET. The 1-6 PM window looks dry. County rip current risk is rated Moderate (information only). Sea pests reported: Man O War. No water quality advisories nearby.",
-    "explanation": "Good to go. The lifeguards have the yellow flag up, which means the water is open and conditions are a bit of surf or current, but open.\n\nThe afternoon looks genuinely clear, which is unusual for August - no real storm signal in the 1-6 PM window.\n\nFor what it's worth, the county rip current risk is rated moderate. That number is a forecast written before dawn for the whole coastline and it regularly disagrees with the flag actually flying at Pompano, so treat it as background, not a veto. Sea pests reported: Man O War. Worth a glance along the waterline before you get in."
+    "summary": "The flag is yellow as of 11:16 PM ET. County rip current risk is rated Low (information only). No water quality advisories nearby.",
+    "explanation": "Good to go. The lifeguards have the yellow flag up, which means the water is open and conditions are a bit of surf or current, but open.\n\nFor what it's worth, the county rip current risk is rated low. That number is a forecast written before dawn for the whole coastline and it regularly disagrees with the flag actually flying at Pompano, so treat it as background, not a veto."
   }
 }
