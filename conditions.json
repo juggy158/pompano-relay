@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-08T03:22:16+00:00",
-  "generated_et": "2026-12-07 11:22 PM ET",
+  "generated_utc": "2026-12-09T00:33:12+00:00",
+  "generated_et": "2026-12-08 8:33 PM ET",
   "beach": "Pompano Beach, FL (Broward County)",
   "flag": {
     "colors": [
-      "yellow"
+      "green"
     ],
     "flag_says": "GO",
     "double_red": false,
@@ -14,7 +14,7 @@
     "unavailable": false,
     "stale": false,
     "demo_data": false,
-    "last_updated_utc": "2026-12-08T03:16:50.817Z"
+    "last_updated_utc": "2026-12-09T00:33:14.048Z"
   },
   "alerts": [],
   "swim_window_1_to_6pm": {
@@ -24,11 +24,11 @@
   },
   "rip_current": {
     "broward_risk": "Low",
-    "surf_height": "1 foot or less",
+    "surf_height": "Around 1 foot",
     "thunderstorm_potential": "None",
     "waterspout_risk": "None",
     "max_heat_index": null,
-    "issued": "2026-12-07T20:21:00+00:00",
+    "issued": "2026-12-08T20:01:00+00:00",
     "note": "Rip risk is informational only, never a veto - the live flag governs. Thunderstorm and waterspout fields DO matter: those are hard no-goes."
   },
   "water_quality": {
@@ -120,7 +120,7 @@
   "verdict": {
     "call": "GO",
     "stoppers": [],
-    "summary": "The flag is yellow as of 11:16 PM ET. County rip current risk is rated Low (information only). No water quality advisories nearby.",
-    "explanation": "Good to go. The lifeguards have the yellow flag up, which means the water is open and conditions are a bit of surf or current, but open.\n\nFor what it's worth, the county rip current risk is rated low. That number is a forecast written before dawn for the whole coastline and it regularly disagrees with the flag actually flying at Pompano, so treat it as background, not a veto."
+    "summary": "The flag is green as of 8:33 PM ET. County rip current risk is rated Low (information only). No water quality advisories nearby.",
+    "explanation": "Good to go. The lifeguards have the green flag up, which means the water is open and conditions are calm.\n\nFor what it's worth, the county rip current risk is rated low. That number is a forecast written before dawn for the whole coastline and it regularly disagrees with the flag actually flying at Pompano, so treat it as background, not a veto."
   }
 }
