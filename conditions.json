@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-14T04:51:34+00:00",
-  "generated_et": "2026-12-14 12:51 AM ET",
+  "generated_utc": "2026-12-15T11:12:29+00:00",
+  "generated_et": "2026-12-15 7:12 AM ET",
   "beach": "Pompano Beach, FL (Broward County)",
   "flag": {
     "colors": [
@@ -9,84 +9,77 @@
     "flag_says": "NO GO",
     "double_red": false,
     "sea_pests": "Man O War",
-    "water_temp_f": 79,
-    "air_temp_f": 77,
+    "water_temp_f": 78,
+    "air_temp_f": 76,
     "unavailable": false,
     "stale": false,
     "demo_data": false,
-    "last_updated_utc": "2026-12-14T04:51:35.354Z"
+    "last_updated_utc": "2026-12-15T11:12:31.015Z"
   },
   "alerts": [
     {
       "event": "Rip Current Statement",
-      "severity": "Moderate",
-      "onset": "2026-12-13T17:13:00-05:00",
-      "ends": "2026-12-15T07:00:00-05:00",
-      "headline": "Rip Current Statement issued December 13 at 5:13PM EST until December 15 at 7:00AM EST by NWS Miami FL"
-    },
-    {
-      "event": "High Surf Advisory",
       "severity": "Minor",
-      "onset": "2026-12-13T17:13:00-05:00",
-      "ends": "2026-12-14T13:00:00-05:00",
-      "headline": "High Surf Advisory issued December 13 at 5:13PM EST until December 14 at 1:00PM EST by NWS Miami FL"
+      "onset": "2026-12-15T02:21:00-05:00",
+      "ends": "2026-12-15T07:00:00-05:00",
+      "headline": "The Rip Current Statement has been cancelled."
     }
   ],
   "swim_window_1_to_6pm": {
     "hours": [
       {
         "hour_et": "1 PM",
-        "temp_f": 83,
-        "precip_pct": 8,
-        "forecast": "Mostly Cloudy",
-        "wind": "22 mph"
+        "temp_f": 78,
+        "precip_pct": 52,
+        "forecast": "Chance Showers And Thunderstorms",
+        "wind": "14 mph"
       },
       {
         "hour_et": "2 PM",
-        "temp_f": 83,
-        "precip_pct": 5,
-        "forecast": "Partly Sunny",
-        "wind": "22 mph"
+        "temp_f": 78,
+        "precip_pct": 65,
+        "forecast": "Showers And Thunderstorms Likely",
+        "wind": "14 mph"
       },
       {
         "hour_et": "3 PM",
-        "temp_f": 83,
-        "precip_pct": 7,
-        "forecast": "Partly Sunny",
-        "wind": "22 mph"
+        "temp_f": 78,
+        "precip_pct": 61,
+        "forecast": "Showers And Thunderstorms Likely",
+        "wind": "13 mph"
       },
       {
         "hour_et": "4 PM",
-        "temp_f": 84,
-        "precip_pct": 8,
-        "forecast": "Partly Sunny",
-        "wind": "21 mph"
+        "temp_f": 76,
+        "precip_pct": 79,
+        "forecast": "Showers And Thunderstorms",
+        "wind": "12 mph"
       },
       {
         "hour_et": "5 PM",
-        "temp_f": 83,
-        "precip_pct": 7,
-        "forecast": "Partly Sunny",
-        "wind": "18 mph"
+        "temp_f": 74,
+        "precip_pct": 82,
+        "forecast": "Showers And Thunderstorms",
+        "wind": "10 mph"
       },
       {
         "hour_et": "6 PM",
-        "temp_f": 82,
-        "precip_pct": 4,
-        "forecast": "Partly Sunny",
-        "wind": "17 mph"
+        "temp_f": 73,
+        "precip_pct": 88,
+        "forecast": "Showers And Thunderstorms",
+        "wind": "9 mph"
       }
     ],
-    "max_precip_pct": 8,
-    "thunder_in_window": false
+    "max_precip_pct": 88,
+    "thunder_in_window": true
   },
   "rip_current": {
     "broward_risk": "High",
-    "surf_height": "4 to 6 feet",
+    "surf_height": "1 to 2 feet",
     "thunderstorm_potential": "Low",
     "waterspout_risk": "None",
     "max_heat_index": null,
-    "issued": "2026-12-13T20:01:00+00:00",
+    "issued": "2026-12-15T09:46:00+00:00",
     "note": "Rip risk is informational only, never a veto - the live flag governs. Thunderstorm and waterspout fields DO matter: those are hard no-goes."
   },
   "water_quality": {
@@ -166,35 +159,35 @@
       },
       {
         "site": "Minnesota Street",
-        "sampled": "11/30/2026",
-        "enterococcus": "10",
+        "sampled": "12/7/2026",
+        "enterococcus": "9",
         "status": "Good",
         "advisory": "No"
       },
       {
         "site": "NE 16th St Pompano",
-        "sampled": "11/30/2026",
+        "sampled": "12/7/2026",
         "enterococcus": "9",
         "status": "Good",
         "advisory": "No"
       },
       {
         "site": "Oakland Park Blvd",
-        "sampled": "11/30/2026",
-        "enterococcus": "9",
+        "sampled": "12/7/2026",
+        "enterococcus": "20",
         "status": "Good",
         "advisory": "No"
       },
       {
         "site": "Pompano Beach Pier",
-        "sampled": "11/30/2026",
+        "sampled": "12/7/2026",
         "enterococcus": "9",
         "status": "Good",
         "advisory": "No"
       },
       {
         "site": "Sebastian Street",
-        "sampled": "11/30/2026",
+        "sampled": "12/7/2026",
         "enterococcus": "9",
         "status": "Good",
         "advisory": "No"
@@ -213,9 +206,10 @@
   "verdict": {
     "call": "NO GO",
     "stoppers": [
-      "red flag - the water is closed"
+      "red flag - the water is closed",
+      "storms likely, up to 88% in the swim window"
     ],
-    "summary": "The flag is red as of 12:51 AM ET. Calling it off because: red flag - the water is closed. The 1-6 PM window looks dry. County rip current risk is rated High (information only). Sea pests reported: Man O War. No water quality advisories nearby.",
-    "explanation": "Not today. Red flag - the water is closed. This is the kind of thing that genuinely changes during the day, so it's worth a re-check before you write the afternoon off entirely.\n\nThe afternoon looks genuinely clear, which is unusual for August - no real storm signal in the 1-6 PM window.\n\nFor what it's worth, the county rip current risk is rated high. That number is a forecast written before dawn for the whole coastline and it regularly disagrees with the flag actually flying at Pompano, so treat it as background, not a veto. Sea pests reported: Man O War. Worth a glance along the waterline before you get in."
+    "summary": "The flag is red as of 7:12 AM ET. Calling it off because: red flag - the water is closed; storms likely, up to 88% in the swim window. Rain chance peaks around 88% near 6 PM; get out of the water at the first thunder. County rip current risk is rated High (information only). Sea pests reported: Man O War. No water quality advisories nearby.",
+    "explanation": "Not today. Red flag - the water is closed. There's also storms likely, up to 88% in the swim window. This is the kind of thing that genuinely changes during the day, so it's worth a re-check before you write the afternoon off entirely.\n\nStorms are the thing to watch. Rain chances climb through the afternoon, running highest from about 1 PM to 6 PM and peaking near 88% around 6 PM. That is the normal South Florida summer pattern rather than a washout - it usually means a cell builds, rains hard somewhere nearby for twenty minutes, and moves on. The rule that matters is lightning: flags say nothing about it, so get out of the water at the first rumble and wait half an hour after the last one.\n\nFor what it's worth, the county rip current risk is rated high. That number is a forecast written before dawn for the whole coastline and it regularly disagrees with the flag actually flying at Pompano, so treat it as background, not a veto. Sea pests reported: Man O War. Worth a glance along the waterline before you get in."
   }
 }
