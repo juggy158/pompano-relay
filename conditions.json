@@ -1,57 +1,78 @@
 {
-  "generated_utc": "2026-12-16T22:04:32+00:00",
-  "generated_et": "2026-12-16 6:04 PM ET",
+  "generated_utc": "2026-12-17T18:50:58+00:00",
+  "generated_et": "2026-12-17 2:50 PM ET",
   "beach": "Pompano Beach, FL (Broward County)",
   "flag": {
     "colors": [
-      "green"
+      "red"
     ],
-    "flag_says": "GO",
+    "flag_says": "NO GO",
     "double_red": false,
     "sea_pests": null,
     "water_temp_f": 78,
-    "air_temp_f": 66,
+    "air_temp_f": 71,
     "unavailable": false,
     "stale": false,
     "demo_data": false,
-    "last_updated_utc": "2026-12-16T22:04:33.094Z"
+    "last_updated_utc": "2026-12-17T18:50:59.801Z"
   },
   "alerts": [
     {
       "event": "Rip Current Statement",
       "severity": "Moderate",
-      "onset": "2026-12-16T16:24:00-05:00",
-      "ends": "2026-12-18T04:00:00-05:00",
-      "headline": "Rip Current Statement issued December 16 at 4:24PM EST until December 18 at 4:00AM EST by NWS Miami FL"
+      "onset": "2026-12-17T00:50:00-05:00",
+      "ends": "2026-12-18T19:00:00-05:00",
+      "headline": "Rip Current Statement issued December 17 at 12:50AM EST until December 18 at 7:00PM EST by NWS Miami FL"
     }
   ],
   "swim_window_1_to_6pm": {
     "hours": [
       {
+        "hour_et": "2 PM",
+        "temp_f": 75,
+        "precip_pct": 89,
+        "forecast": "Showers And Thunderstorms",
+        "wind": "13 mph"
+      },
+      {
+        "hour_et": "3 PM",
+        "temp_f": 75,
+        "precip_pct": 77,
+        "forecast": "Showers And Thunderstorms",
+        "wind": "13 mph"
+      },
+      {
+        "hour_et": "4 PM",
+        "temp_f": 75,
+        "precip_pct": 73,
+        "forecast": "Showers And Thunderstorms Likely",
+        "wind": "13 mph"
+      },
+      {
         "hour_et": "5 PM",
-        "temp_f": 71,
-        "precip_pct": 2,
-        "forecast": "Mostly Cloudy",
-        "wind": "15 mph"
+        "temp_f": 75,
+        "precip_pct": 53,
+        "forecast": "Chance Showers And Thunderstorms",
+        "wind": "12 mph"
       },
       {
         "hour_et": "6 PM",
-        "temp_f": 70,
-        "precip_pct": 2,
-        "forecast": "Mostly Cloudy",
-        "wind": "15 mph"
+        "temp_f": 74,
+        "precip_pct": 56,
+        "forecast": "Showers And Thunderstorms Likely",
+        "wind": "13 mph"
       }
     ],
-    "max_precip_pct": 2,
-    "thunder_in_window": false
+    "max_precip_pct": 89,
+    "thunder_in_window": true
   },
   "rip_current": {
     "broward_risk": "High",
-    "surf_height": "1 to 2 feet",
-    "thunderstorm_potential": "None",
+    "surf_height": "3 to 4 feet",
+    "thunderstorm_potential": "Moderate",
     "waterspout_risk": "None",
     "max_heat_index": null,
-    "issued": "2026-12-16T20:21:00+00:00",
+    "issued": "2026-12-17T09:16:00+00:00",
     "note": "Rip risk is informational only, never a veto - the live flag governs. Thunderstorm and waterspout fields DO matter: those are hard no-goes."
   },
   "water_quality": {
@@ -176,9 +197,12 @@
     "water_quality": "https://www.floridahealthybeaches.com/county/broward"
   },
   "verdict": {
-    "call": "GO",
-    "stoppers": [],
-    "summary": "The flag is green as of 6:04 PM ET. The 1-6 PM window looks dry. County rip current risk is rated High (information only). No water quality advisories nearby.",
-    "explanation": "Good to go. The lifeguards have the green flag up, which means the water is open and conditions are calm.\n\nThe afternoon looks genuinely clear, which is unusual for August - no real storm signal in the 1-6 PM window.\n\nFor what it's worth, the county rip current risk is rated high. That number is a forecast written before dawn for the whole coastline and it regularly disagrees with the flag actually flying at Pompano, so treat it as background, not a veto."
+    "call": "NO GO",
+    "stoppers": [
+      "red flag - the water is closed",
+      "storms likely, up to 89% in the swim window"
+    ],
+    "summary": "The flag is red as of 2:50 PM ET. Calling it off because: red flag - the water is closed; storms likely, up to 89% in the swim window. Rain chance peaks around 89% near 2 PM; get out of the water at the first thunder. County rip current risk is rated High (information only). No water quality advisories nearby.",
+    "explanation": "Not today. Red flag - the water is closed. There's also storms likely, up to 89% in the swim window. This is the kind of thing that genuinely changes during the day, so it's worth a re-check before you write the afternoon off entirely.\n\nStorms are the thing to watch. Rain chances climb through the afternoon, running highest from about 2 PM to 6 PM and peaking near 89% around 2 PM. That is the normal South Florida summer pattern rather than a washout - it usually means a cell builds, rains hard somewhere nearby for twenty minutes, and moves on. The rule that matters is lightning: flags say nothing about it, so get out of the water at the first rumble and wait half an hour after the last one.\n\nFor what it's worth, the county rip current risk is rated high. That number is a forecast written before dawn for the whole coastline and it regularly disagrees with the flag actually flying at Pompano, so treat it as background, not a veto."
   }
 }
